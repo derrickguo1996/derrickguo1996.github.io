@@ -1,0 +1,6 @@
+# app-ads.txt — TEST FILE, not production. Safe to edit freely.
+# Spec: IAB Tech Lab ads.txt / app-ads.txt 1.0.3
+# Last updated: 13/08/2026
+
+start.io, 000000, DIRECT
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
